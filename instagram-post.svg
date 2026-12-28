@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+<rect width="1080" height="1080" fill="#f7f4eb"/><circle cx="820" cy="260" r="190" fill="#efb39a"/>
+<path d="M0 850 Q260 720 520 850 T1080 820 V1080 H0Z" fill="#dfe8d9"/>
+<rect x="405" y="330" width="270" height="430" rx="48" fill="#fffdf7" stroke="#245b49" stroke-width="5"/>
+<rect x="485" y="285" width="110" height="60" rx="12" fill="#245b49"/>
+<text x="540" y="520" text-anchor="middle" font-family="Georgia" font-size="58" font-weight="bold" fill="#245b49">glow</text>
+<text x="540" y="580" text-anchor="middle" font-family="Georgia" font-size="58" font-weight="bold" fill="#e98d72">care</text>
+<text x="540" y="105" text-anchor="middle" font-family="Arial" font-size="28" letter-spacing="8" fill="#b96d56">YOUR EVERYDAY SKINCARE</text>
+<text x="540" y="900" text-anchor="middle" font-family="Georgia" font-size="52" fill="#17372e">Simple care.</text>
+<text x="540" y="965" text-anchor="middle" font-family="Georgia" font-size="52" font-style="italic" fill="#245b49">Everyday confidence.</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+<rect width="1080" height="1920" fill="#e9eee3"/><circle cx="800" cy="550" r="300" fill="#efb39a"/>
+<text x="90" y="170" font-family="Arial" font-size="30" letter-spacing="9" fill="#b96d56">MEET GLOWCARE</text>
+<text x="90" y="360" font-family="Georgia" font-size="100" fill="#17372e">Make your</text><text x="90" y="475" font-family="Georgia" font-size="100" font-style="italic" fill="#245b49">routine</text><text x="90" y="590" font-family="Georgia" font-size="100" fill="#17372e">simple.</text>
+<rect x="385" y="760" width="310" height="500" rx="55" fill="#fffdf7" stroke="#245b49" stroke-width="5"/><rect x="470" y="710" width="140" height="65" rx="12" fill="#245b49"/>
+<text x="540" y="985" text-anchor="middle" font-family="Georgia" font-size="70" fill="#245b49">glow</text><text x="540" y="1060" text-anchor="middle" font-family="Georgia" font-size="70" fill="#e98d72">care</text>
+<rect x="90" y="1430" width="900" height="130" rx="12" fill="#245b49"/><text x="540" y="1515" text-anchor="middle" font-family="Arial" font-size="42" font-weight="bold" fill="#fffdf7">EXPLORE THE ROUTINE</text>
+<text x="540" y="1740" text-anchor="middle" font-family="Arial" font-size="27" letter-spacing="5" fill="#17372e">SIMPLE CARE. EVERYDAY CONFIDENCE.</text>
+</svg>

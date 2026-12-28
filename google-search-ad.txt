@@ -1,0 +1,17 @@
+SAMPLE GOOGLE RESPONSIVE SEARCH AD
+
+Headlines:
+1. Make Skincare Simple
+2. Explore the GlowCare Routine
+3. Everyday Care, Made Easy
+4. Discover Your Daily Routine
+5. 10% Off Your First Order
+
+Descriptions:
+1. Explore a simple skincare routine with clear product information. Discover GlowCare.
+2. Start with the essentials. Visit GlowCare and explore our illustrative welcome offer.
+
+Display path: glowcare.example / routine
+CTA: Explore the routine
+
+Note: This is mock ad copy for an academic project. The domain and offer are placeholders.
